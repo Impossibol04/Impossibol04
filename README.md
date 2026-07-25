@@ -1,223 +1,209 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f1a,50:1a1a3e,100:2d2d6e&height=220&section=header&text=Impossibol&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Discord%20Bot%20Developer%20%7C%20Cybersecurity%20Enthusiast&descAlignY=58&descSize=18&descColor=a0a0c0&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:11111b,100:11111b&height=3&width=100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=7289DA&center=true&vCenter=true&width=600&lines=Building+intelligent+Discord+bots+%F0%9F%A4%96;Exploring+offensive+%26+defensive+security+%F0%9F%94%90;Writing+clean+%26+scalable+Python+code+%F0%9F%90%8D;CTF+challenges+%26+OSINT+research+%F0%9F%95%B5%EF%B8%8F;Always+learning%2C+always+building+%E2%9A%99%EF%B8%8F)](https://git.io/typing-svg)
+<pre>
+╭─────────────────────────────────────────────────────────╮
+│  impossibol@archlinux                                   │
+╰─────────────────────────────────────────────────────────╯
+</pre>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Impossibol04&color=7289DA&style=for-the-badge&label=PROFILE+VIEWS)
-
-**[🇬🇧 English](#-english-version) • [🇫🇷 Français](#-version-française)**
-
-</div>
-
----
-
-<details open>
-<summary><h2>🇬🇧 English version</h2></summary>
-
-## 👤 About me
-
-Hey, I'm **Impossibol** — a self-driven developer from **France** with a passion for building things that actually matter.
-
-I specialize in crafting robust **Discord bots** and diving deep into **cybersecurity** — from writing clean automation scripts to pulling apart systems to understand how they tick. I'm particularly drawn to the intersection of **offensive security** and **tool development**, where creativity meets technical precision.
-
-When I'm not coding, I'm grinding CTF challenges, exploring OSINT techniques, or tinkering with my Hyprland setup.
-
-> 💡 **Currently focused on:** expanding my cybersecurity skill set & shipping my first public projects.
-
----
-
-## 🛠️ Languages & Tools
-
-<div align="center">
-
-### 💻 Development
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Discord.py](https://img.shields.io/badge/Discord.py-7289DA?style=for-the-badge&logo=discord&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🔐 Security & Systems
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Tor](https://img.shields.io/badge/Tor-7D4698?style=for-the-badge&logo=torproject&logoColor=white)
-
-### 🔧 Workflow & Environment
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=CBA6F7&center=true&vCenter=true&width=600&lines=%24+whoami;Impossibol;%24+cat+about.txt;Discord+bot+dev+%2B+cybersec+enthusiast;%24+echo+%24STATUS;Building%2C+breaking%2C+learning." />
+</a>
 
 </div>
 
----
-
-## 🎯 Areas of Interest
-
-<div align="center">
-
-| Domain | Focus |
-|--------|-------|
-| 📡 **Discord Bot Development** | Custom commands, automation, moderation systems, API integrations |
-| 🔒 **Offensive Security** | CTF challenges, web exploitation, OSINT, pentesting methodologies |
-| 🛡️ **Defensive Security** | Threat analysis, network monitoring, log analysis |
-| 🐍 **Python Development** | Scripting, API integration, security tooling |
-
-</div>
-
----
-
-## 📂 Featured Projects
-
-| Project | Description | Stack | Status |
-|---------|-------------|-------|--------|
-| 🤖 **Mayssou** | Discord bot with advanced moderation & custom command system | `JavaScript` `Node.js` | 🔒 Private |
-| 🌐 **Portfolio** | Personal website — currently in development | `HTML` `CSS` `JavaScript` | 🚧 WIP |
-| 🔐 **[Cybersec Tool]** | Security-oriented project — in progress | `Python` | 🚧 WIP |
-
-> More coming soon — sharpening my skills and preparing first public releases.
-
----
-
-## 🖥️ My Build
-
-<div align="center">
-
-![Hyprland](https://img.shields.io/badge/WM-Hyprland-1e1e2e?style=for-the-badge&logo=linux&logoColor=white)
-![CPU](https://img.shields.io/badge/CPU-i3--8100-0071C5?style=for-the-badge&logo=Intel&logoColor=white)
-![GPU](https://img.shields.io/badge/GPU-GTX%201050-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![RAM](https://img.shields.io/badge/RAM-16GB%20DDR4-4B9CD3?style=for-the-badge&logo=crucial&logoColor=white)
-
-</div>
-
-</details>
-
----
-
-<details open>
-<summary><h2>🇫🇷 Version française</h2></summary>
-
-## 👤 À propos de moi
-
-Salut, je suis **Impossibol** — développeur autodidacte basé en **France**, passionné par la création d'outils qui ont un vrai impact.
-
-Je me spécialise dans la conception de **bots Discord** robustes et l'exploration de la **cybersécurité** — des scripts d'automatisation jusqu'à la dissection des systèmes pour comprendre comment ils fonctionnent en profondeur. Je suis particulièrement attiré par l'intersection entre la **sécurité offensive** et le **développement d'outils**, là où créativité rime avec précision technique.
-
-Quand je ne code pas, je travaille sur des CTF, explore des techniques OSINT ou bricole ma configuration Hyprland.
-
-> 💡 **En ce moment :** développement de mes compétences en cybersécurité & préparation de mes premiers projets publics.
-
----
-
-## 🛠️ Langages & Outils
-
-<div align="center">
-
-### 💻 Développement
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Discord.py](https://img.shields.io/badge/Discord.py-7289DA?style=for-the-badge&logo=discord&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🔐 Sécurité & Systèmes
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Tor](https://img.shields.io/badge/Tor-7D4698?style=for-the-badge&logo=torproject&logoColor=white)
-
-### 🔧 Workflow & Environnement
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
-
----
-
-## 🎯 Domaines d'intérêt
-
-<div align="center">
-
-| Domaine | Focus |
-|---------|-------|
-| 📡 **Développement de Bots Discord** | Commandes personnalisées, automatisation, modération, intégrations API |
-| 🔒 **Sécurité Offensive** | CTF, exploitation web, OSINT, méthodologies de pentest |
-| 🛡️ **Sécurité Défensive** | Analyse de menaces, surveillance réseau, analyse de logs |
-| 🐍 **Développement Python** | Scripting, intégration d'API, outils de sécurité |
-
-</div>
-
----
-
-## 📂 Projets mis en avant
-
-| Projet | Description | Stack | Statut |
-|--------|-------------|-------|--------|
-| 🤖 **Mayssou** | Bot Discord avec modération avancée & système de commandes personnalisées | `JavaScript` `Node.js` | 🔒 Privé |
-| 🌐 **Portfolio** | Site personnel — en cours de développement | `HTML` `CSS` `JavaScript` | 🚧 En cours |
-| 🔐 **[Outil Cybersec]** | Projet orienté sécurité — en progression | `Python` | 🚧 En cours |
-
-> D'autres projets arrivent bientôt — je peaufine mes compétences et prépare mes premières publications.
-
----
-
-## 🖥️ Ma Configuration
-
-<div align="center">
-
-![Hyprland](https://img.shields.io/badge/WM-Hyprland-1e1e2e?style=for-the-badge&logo=linux&logoColor=white)
-![CPU](https://img.shields.io/badge/CPU-i3--8100-0071C5?style=for-the-badge&logo=Intel&logoColor=white)
-![GPU](https://img.shields.io/badge/GPU-GTX%201050-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![RAM](https://img.shields.io/badge/RAM-16GB%20DDR4-4B9CD3?style=for-the-badge&logo=crucial&logoColor=white)
-
-</div>
-
-</details>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Impossibol04&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Impossibol04&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
-
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Impossibol04&theme=tokyonight&hide_border=true)
-
-</div>
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Impossibol04&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 📫 Contact
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-impossibol004.pro%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:impossibol004.pro@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Impossibol04-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Impossibol04)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d2d6e,50:1a1a3e,100:0f0f1a&height=120&section=footer" width="100%"/>
-
-*"Security is not a product, but a process."* — Bruce Schneier
 <br>
-*"La sécurité n'est pas un produit, mais un processus."* — Bruce Schneier
+
+<div align="center">
+<img src="https://img.shields.io/badge/──────────%20system%20info%20──────────-11111b?style=flat-square&color=181825&labelColor=181825"/>
+</div>
+
+<div align="center">
+
+<table><tr><td align="left">
+
+```text
+       ▄▄▄▄▄▄▄            impossibol@archlinux
+     ▄█████████▄          ────────────────────
+   ▄████ ▄▄▄▄ ████▄       OS       : Arch Linux x86_64
+  █████ ██████ █████      WM       : Hyprland (wlroots)
+ █████  ██████  █████     Kernel   : Linux 6.x.x-arch1-1
+ █████  ██████  █████     Shell    : zsh / bash
+  █████ ██████ █████      Terminal : kitty
+   ▀████ ▀▀▀▀ ████▀       Editor   : VS Code / Neovim
+     ▀█████████▀          CPU      : Intel i3-8100
+       ▀▀▀▀▀▀▀            GPU      : NVIDIA GTX 1050
+                          RAM      : 16GB DDR4
+                          Theme    : Catppuccin Mocha
+                          Focus    : Discord bots · Cybersecurity
+                          Status   : shipping first public repos 🚧
+```
+
+</table>
+</div>
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/──────────%20about%20──────────-11111b?style=flat-square&color=181825&labelColor=181825"/>
+</div>
+
+<table align="center">
+<tr><td>
+
+```
+$ cat ~/about.md
+```
+Self-driven developer from **France**, building things that
+actually matter. I specialize in crafting robust **Discord bots**
+and diving into **cybersecurity** — from clean automation scripts
+to pulling systems apart to understand how they tick.
+
+Drawn to the intersection of **offensive security** and **tool
+development**, where creativity meets technical precision.
+
+Off the keyboard: grinding CTFs, exploring OSINT, tinkering with
+my Hyprland rice.
+
+```
+$ echo $CURRENTLY_FOCUSED_ON
+expanding my cybersecurity skillset & shipping first public projects
+```
+
+</td></tr>
+</table>
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/──────────%20stack%20──────────-11111b?style=flat-square&color=181825&labelColor=181825"/>
+</div>
+
+<div align="center">
+
+`~/stack/dev` &nbsp;
+<img src="https://img.shields.io/badge/Python-CBA6F7?style=flat-square&logo=python&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/JavaScript-F9E2AF?style=flat-square&logo=javascript&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/Node.js-A6E3A1?style=flat-square&logo=nodedotjs&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/Discord.py-89B4FA?style=flat-square&logo=discord&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/SQL-74C7EC?style=flat-square&logo=mysql&logoColor=11111b"/>
+
+<br><br>
+
+`~/stack/security` &nbsp;
+<img src="https://img.shields.io/badge/Kali_Linux-F38BA8?style=flat-square&logo=kalilinux&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/Wireshark-89DCEB?style=flat-square&logo=wireshark&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/Burp_Suite-FAB387?style=flat-square&logo=burpsuite&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/Tor-B4BEFE?style=flat-square&logo=torproject&logoColor=11111b"/>
+
+<br><br>
+
+`~/stack/env` &nbsp;
+<img src="https://img.shields.io/badge/Hyprland-CBA6F7?style=flat-square&logo=wayland&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/Arch_Linux-89B4FA?style=flat-square&logo=archlinux&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/Git-F38BA8?style=flat-square&logo=git&logoColor=11111b"/>
+<img src="https://img.shields.io/badge/Neovim-A6E3A1?style=flat-square&logo=neovim&logoColor=11111b"/>
 
 </div>
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/──────────%20interests%20──────────-11111b?style=flat-square&color=181825&labelColor=181825"/>
+</div>
+
+<div align="center">
+
+```
+$ ls -1 ~/interests/
+```
+
+| domain | focus |
+|:---|:---|
+| `discord-bots/`   | custom commands · automation · moderation · API integrations |
+| `offensive-sec/`  | CTF challenges · web exploitation · OSINT · pentest methodology |
+| `defensive-sec/`  | threat analysis · network monitoring · log analysis |
+| `python-tooling/` | scripting · API integration · security tooling |
+
+</div>
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/──────────%20projects%20──────────-11111b?style=flat-square&color=181825&labelColor=181825"/>
+</div>
+
+<div align="center">
+
+```
+$ ls -la ~/projects/
+```
+
+| project | description | stack | status |
+|:---|:---|:---:|:---:|
+| 🤖 `mayssou/` | Discord bot — advanced moderation & custom command system | `JS` `Node.js` | 🔒 private |
+| 🌐 `portfolio/` | personal site — currently in development | `HTML` `CSS` `JS` | 🚧 wip |
+| 🔐 `cybertool.py` | multi-feature cybersec toolkit — IOC detection, entropy analysis, plugin architecture | `Python` | 🚧 `v4.1` |
+
+</div>
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/──────────%20stats%20──────────-11111b?style=flat-square&color=181825&labelColor=181825"/>
+</div>
+
+<div align="center">
+
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Impossibol04&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=11111b&title_color=CBA6F7&icon_color=CBA6F7&text_color=CDD6F4&border_color=313244"/>
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Impossibol04&layout=compact&hide_border=true&langs_count=6&bg_color=11111b&title_color=CBA6F7&text_color=CDD6F4&border_color=313244"/>
+
+<img src="https://streak-stats.demolab.com/?user=Impossibol04&hide_border=true&background=11111b&ring=CBA6F7&fire=F38BA8&currStreakLabel=CBA6F7&sideLabels=CDD6F4&currStreakNum=CDD6F4&sideNums=CDD6F4&dates=6C7086&border=313244"/>
+
+<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Impossibol04&hide_border=true&area=true&color=CBA6F7&line=CBA6F7&point=F5C2E7&bg_color=11111b"/>
+</a>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Impossibol04&no-frame=true&column=7&margin-w=8&margin-h=8&theme=onedark"/>
+
+</div>
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/──────────%20contact%20──────────-11111b?style=flat-square&color=181825&labelColor=181825"/>
+</div>
+
+<div align="center">
+
+```
+$ cat ~/.contact
+```
+
+<a href="mailto:impossibol004.pro@gmail.com">
+  <img src="https://img.shields.io/badge/mail-impossibol004.pro%40gmail.com-CBA6F7?style=flat-square&logo=gmail&logoColor=11111b"/>
+</a>
+<a href="https://github.com/Impossibol04">
+  <img src="https://img.shields.io/badge/github-Impossibol04-CBA6F7?style=flat-square&logo=github&logoColor=11111b"/>
+</a>
+
+</div>
+
+<br>
+
+<div align="center">
+
+```
+$ fortune
+"Security is not a product, but a process." — Bruce Schneier
+
+$ exit
+```
+
+<img src="https://komarev.com/ghpvc/?username=Impossibol04&color=CBA6F7&style=flat-square&label=views"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:11111b,100:11111b&height=3&width=100%"/>
