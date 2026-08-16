@@ -157,16 +157,17 @@ $ ls -la ~/projects/
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Impossibol04&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=11111b&title_color=CBA6F7&icon_color=CBA6F7&text_color=CDD6F4&border_color=313244&_=123"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Impossibol04&layout=compact&hide_border=true&langs_count=6&bg_color=11111b&title_color=CBA6F7&text_color=CDD6F4&border_color=313244&_=123"/>
+<!-- Stats générales (harmonisé) -->
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=impossibol04&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&_=123"/>
 
-<img src="https://streak-stats.demolab.com/?user=Impossibol04&hide_border=true&background=11111b&ring=CBA6F7&fire=F38BA8&currStreakLabel=CBA6F7&sideLabels=CDD6F4&currStreakNum=CDD6F4&sideNums=CDD6F4&dates=6C7086&border=313244&_=123"/>
+<!-- Langages par dépôt (harmonisé) -->
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=impossibol04&layout=compact&hide_border=true&langs_count=6&theme=tokyonight&_=123"/>
 
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Impossibol04&hide_border=true&area=true&color=CBA6F7&line=CBA6F7&point=F5C2E7&bg_color=11111b"/>
-</a>
+<!-- Graphique d'activité (déjà en tokyonight) -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=impossibol04&theme=tokyonight&_=123"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Impossibol04&no-frame=true&column=7&margin-w=8&margin-h=8&theme=onedark"/>
+<!-- Streak (harmonisée) -->
+<img src="https://streak-stats.demolab.com/?user=impossibol04&theme=tokyonight&hide_border=true&_=123"/>
 
 </div>
 
