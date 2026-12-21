@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56">
-<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#cba6f7" stop-opacity=".8"/><stop offset="1" stop-color="#cba6f7" stop-opacity="0"/></linearGradient>
-<linearGradient id="l2" x1="1" x2="0"><stop offset="0" stop-color="#cba6f7" stop-opacity=".8"/><stop offset="1" stop-color="#cba6f7" stop-opacity="0"/></linearGradient></defs>
-<style>text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}</style>
-<rect x="80" y="27" width="310.0" height="2" rx="1" fill="url(#l2)"/>
-<rect x="610.0" y="27" width="310.0" height="2" rx="1" fill="url(#l)"/>
-<text x="500.0" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#cba6f7">&gt; ~/about</text>
-</svg>
