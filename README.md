@@ -5,6 +5,7 @@
 <br/><br/>
 
 <img src="https://skillicons.dev/icons?i=rust,py,js,nodejs,bash,mysql,arch,linux,git,neovim&theme=dark" alt="stack"/>
+
 <br/><br/>
 
 | | Project | Description | Stack | Status |
@@ -13,7 +14,7 @@
 | 🤖 | **mayssou** | Discord bot: advanced moderation & custom commands | Node.js | private |
 | 🌐 | **portfolio** | Personal website | HTML · CSS · JS | wip |
 
-<br/><br/>
+<br/>
 
 <img height="150" src="https://github-stats-extended.vercel.app/api?username=impossibol04&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&border_radius=10&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&ring_color=cba6f7" alt="stats"/>
 <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=impossibol04&layout=compact&langs_count=6&hide_border=true&border_radius=10&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&ring_color=cba6f7" alt="languages"/>
