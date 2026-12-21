@@ -5,6 +5,13 @@
 <br/><br/>
 
 <img src="https://skillicons.dev/icons?i=rust,py,js,nodejs,bash,mysql,arch,linux,git,neovim&theme=dark" alt="stack"/>
+<br/><br/>
+
+| | Project | Description | Stack | Status |
+|:-:|:--|:--|:-:|:-:|
+| 🔐 | **cybertool.py** | Modular security toolkit: IOC detection, entropy analysis, plugins | Python | v4.1 |
+| 🤖 | **mayssou** | Discord bot: advanced moderation & custom commands | Node.js | private |
+| 🌐 | **portfolio** | Personal website | HTML · CSS · JS | wip |
 
 <br/><br/>
 
