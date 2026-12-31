@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:11111b,45:1e1e2e,100:cba6f7&height=220&section=header&text=Impossibol&fontSize=64&fontColor=cdd6f4&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%E2%80%A2%20CTF%20%E2%80%A2%20TOOLING&descSize=16&descAlignY=60&descColor=b4befe" alt="Impossibol — Cybersecurity, CTF, tooling" />
+<img width="100%" src="assets/cybersec-banner.svg" alt="Impossibol — Cybersecurity, CTF, tooling" />
 
 <a href="#about"><img src="https://img.shields.io/badge/ABOUT-181825?style=flat-square&logo=readme&logoColor=cba6f7" alt="About" /></a>
 <a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-181825?style=flat-square&logo=github&logoColor=89b4fa" alt="Projects" /></a>
