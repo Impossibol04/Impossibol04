@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.5" stop-color="#0b2a5c"/>
+      <stop offset="1" stop-color="#1f6feb"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;2 0" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#58a6ff" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <rect width="1200" height="240" fill="url(#grid)"/>
+
+  <rect x="0" y="-40" width="1200" height="40" fill="url(#scan)">
+    <animate attributeName="y" values="-40;240" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <g font-family="JetBrains Mono, Consolas, 'Courier New', monospace" text-anchor="middle">
+    <text x="600" y="128" font-size="72" font-weight="700" fill="#58a6ff" opacity="0" letter-spacing="10">IMPOSSIBOL
+      <animate attributeName="opacity" values="0;0;0.6;0;0;0" keyTimes="0;0.90;0.92;0.94;0.96;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="600;600;606;594;600;600" keyTimes="0;0.90;0.92;0.94;0.96;1" dur="6s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="128" font-size="72" font-weight="700" fill="#ffffff" letter-spacing="10" filter="url(#glow)" opacity="0">IMPOSSIBOL
+      <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+    </text>
+    <text x="600" y="176" font-size="16" fill="#c9d1d9" letter-spacing="6" opacity="0">CYBERSECURITY · SOFTWARE · CURIOSITY
+      <animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="1s" fill="freeze"/>
+    </text>
+  </g>
+</svg>
