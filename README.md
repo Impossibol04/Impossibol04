@@ -86,10 +86,11 @@ build → break → learn → repeat
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Impossibol04&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=1f6feb&text_color=c9d1d9&hide_rank=true" height="165" alt="GitHub stats"/>
-<img src="https://streak-stats.demolab.com?user=Impossibol04&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" height="165" alt="Streak"/>
+<img src="https://streak-stats.demolab.com?user=Impossibol04&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="Streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Impossibol04&bg_color=0d1117&color=58A6FF&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true" width="100%" alt="Contribution graph"/>
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Impossibol04&bg_color=0d1117&color=58A6FF&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&title_color=58A6FF" width="100%" alt="Contribution graph"/>
 
 </div>
 
