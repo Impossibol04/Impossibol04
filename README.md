@@ -30,7 +30,7 @@ When I don't understand how something works, I end up building my own version of
 
 <img src="https://streak-stats.demolab.com?user=Impossibol04&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="GitHub streak" width="420"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Impossibol04&layout=donut&langs_count=6&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&custom_title=Most%20used%20languages" alt="Most used languages" height="200"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Impossibol04&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&card_width=420" alt="Most used languages"/>
 
 ### Contact
 
